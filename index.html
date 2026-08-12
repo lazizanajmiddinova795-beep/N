@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laziza Najmiddinova — 3D Cosmic Portfolio</title>
+    <meta name="description" content="Laziza Najmiddinova — Full Stack Developer & AI Engineer. 3D interaktiv portfolio sajt. Zenfinity Developer Team a'zosi." />
+    <meta name="author" content="Laziza Najmiddinova" />
+    <meta name="keywords" content="Laziza Najmiddinova, Full Stack Developer, AI Engineer, Portfolio, Three.js, 3D, Zenfinity" />
+    <meta property="og:title" content="Laziza Najmiddinova — 3D Cosmic Portfolio" />
+    <meta property="og:description" content="Full Stack Developer & AI Engineer. Interactive 3D space portfolio." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- 3D Canvas -->
+    <canvas id="bg"></canvas>
+
+    <!-- Yuqori Chap Tarafda Tillar Paneli -->
+    <div class="lang-switcher">
+      <button class="lang-btn active" data-lang="uz">UZ</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+      <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- Sayyora Nomlari Container -->
+    <div id="labels-container"></div>
+
+    <!-- Sayyora Ichidagi HUD (Koinot Atmosferasi) -->
+    <div id="planet-hud" class="hud-hidden">
+      <button id="back-btn">🚀 Orbitaga Qaytish</button>
+      <div id="hud-content"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
